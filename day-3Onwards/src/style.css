@@ -1,0 +1,81 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+html,
+body {
+height: 100%;
+width: 100%;
+}
+
+body{
+  background-color: black;
+
+}
+
+/* .box{
+  width: 100px;
+  height: 100px;
+  background-color: white;
+  margin-bottom: 1rem;
+
+
+} */
+
+/* ANIMATION */
+/* #app{
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+} */
+
+/* .heading{
+  overflow: hidden;
+}
+
+h1{
+  color: white;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 5rem;
+  line-height: 0.9;
+}
+
+span{
+  display: inline-block;
+} */
+
+
+
+/* TIMELINE */
+
+/* .box,
+.box1,
+.box2,
+.box3{
+  width: 100px;
+  height: 100px;
+  margin-bottom: 1rem;
+
+}
+
+.box{
+  background-color: aqua;
+}
+
+.box1{
+  background-color: rgba(115, 0, 255, 0.941);
+}
+
+.box2{
+  background-color: rgb(136, 255, 0);
+}
+
+.box3{
+  background-color: rgb(255, 0, 183);
+} */
+
+
+
